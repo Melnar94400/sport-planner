@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:46:46.028517+00:00",
+  "generatedAt": "2026-11-30T17:49:37.174996+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -4670,7 +4670,7 @@
       "equipe2": "PELISSANNE BASKET AVENIR",
       "opponent": "PELISSANNE BASKET AVENIR",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -4976,7 +4976,7 @@
       "equipe2": "CANNES BASKET OLYMPIQUE",
       "opponent": "CANNES BASKET OLYMPIQUE",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -4993,7 +4993,7 @@
       "equipe2": "AIL DE ROUSSET - 2",
       "opponent": "AIL DE ROUSSET - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5010,7 +5010,7 @@
       "equipe2": "ATHLETIC BASKET CLUB - BAUME SAINT-MAXIMIN",
       "opponent": "ATHLETIC BASKET CLUB - BAUME SAINT-MAXIMIN",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5027,7 +5027,7 @@
       "equipe2": "EGUILLES CLUB OMNISPORTS - 1",
       "opponent": "EGUILLES CLUB OMNISPORTS - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5044,7 +5044,7 @@
       "equipe2": "U.S TREVARESSE - 1",
       "opponent": "U.S TREVARESSE - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5061,7 +5061,7 @@
       "equipe2": "UNION SPORTIVE ET CULTURELLE DE LA ROUVIERE MARSEILLE",
       "opponent": "UNION SPORTIVE ET CULTURELLE DE LA ROUVIERE MARSEILLE",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5129,7 +5129,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
