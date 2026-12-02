@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:49:37.174996+00:00",
+  "generatedAt": "2026-12-02T00:45:13.145207+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -5146,7 +5146,7 @@
       "equipe2": "ES PENNES MIRABEAU - 2",
       "opponent": "ES PENNES MIRABEAU - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
