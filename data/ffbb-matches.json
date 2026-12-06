@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:55:46.587057+00:00",
+  "generatedAt": "2026-12-06T14:54:15.327606+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -5248,7 +5248,7 @@
       "equipe2": "BASKET CLUB GRANSOIS",
       "opponent": "BASKET CLUB GRANSOIS",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5299,7 +5299,7 @@
       "equipe2": "ESR BASKET BALL  AURIOL ROQUEVAIRE - 2",
       "opponent": "ESR BASKET BALL  AURIOL ROQUEVAIRE - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5316,7 +5316,7 @@
       "equipe2": "AS ROGNAC BASKET - 1",
       "opponent": "AS ROGNAC BASKET - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5333,7 +5333,7 @@
       "equipe2": "GOLGOTHS 13",
       "opponent": "GOLGOTHS 13",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5350,7 +5350,7 @@
       "equipe2": "USPEG MARSEILLE - 2",
       "opponent": "USPEG MARSEILLE - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5401,7 +5401,7 @@
       "equipe2": "UNION SPORTIVE AVIGNON/PONTET",
       "opponent": "UNION SPORTIVE AVIGNON/PONTET",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5418,7 +5418,7 @@
       "equipe2": "US SIMIANE BOUC BEL AIR - 2",
       "opponent": "US SIMIANE BOUC BEL AIR - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5435,7 +5435,7 @@
       "equipe2": "CLUB SPORTIF PERTUIS",
       "opponent": "CLUB SPORTIF PERTUIS",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5452,7 +5452,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5469,7 +5469,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5486,7 +5486,7 @@
       "equipe2": "CHATEAUNEUF BASKET-BALL",
       "opponent": "CHATEAUNEUF BASKET-BALL",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5503,7 +5503,7 @@
       "equipe2": "CLUB SPORTIF PERTUIS",
       "opponent": "CLUB SPORTIF PERTUIS",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5520,7 +5520,7 @@
       "equipe2": "MONTFAVET BASKET CLUB",
       "opponent": "MONTFAVET BASKET CLUB",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5537,7 +5537,7 @@
       "equipe2": "IE - CTC LES ECRINS BASKET FEMININ - 1",
       "opponent": "IE - CTC LES ECRINS BASKET FEMININ - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5554,7 +5554,7 @@
       "equipe2": "B.C. CANAILLE - 2",
       "opponent": "B.C. CANAILLE - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
