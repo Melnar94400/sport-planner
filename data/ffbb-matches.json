@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:39:10.762140+00:00",
+  "generatedAt": "2026-12-11T22:41:07.824265+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -5741,7 +5741,7 @@
       "equipe2": "ENT- Berre -BVAC - 2",
       "opponent": "ENT- Berre -BVAC - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
