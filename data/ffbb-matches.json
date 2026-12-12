@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:41:07.824265+00:00",
+  "generatedAt": "2026-12-12T21:18:19.648606+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -5758,7 +5758,7 @@
       "equipe2": "CRAU BC - 1",
       "opponent": "CRAU BC - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5775,7 +5775,7 @@
       "equipe2": "BASKET CLUB CARRY LE ROUET - 1",
       "opponent": "BASKET CLUB CARRY LE ROUET - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5792,7 +5792,7 @@
       "equipe2": "RACING CLUB SAINT JOSEPH DE MARSEILLE",
       "opponent": "RACING CLUB SAINT JOSEPH DE MARSEILLE",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5809,7 +5809,7 @@
       "equipe2": "FOS PROVENCE BASKET",
       "opponent": "FOS PROVENCE BASKET",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5826,7 +5826,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5860,7 +5860,7 @@
       "equipe2": "BASKET CLUB GRANSOIS",
       "opponent": "BASKET CLUB GRANSOIS",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5911,7 +5911,7 @@
       "equipe2": "SENAS BASKET BALL - 1",
       "opponent": "SENAS BASKET BALL - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5928,7 +5928,7 @@
       "equipe2": "GOLGOTHS 13",
       "opponent": "GOLGOTHS 13",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5945,7 +5945,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5962,7 +5962,7 @@
       "equipe2": "LA CIOTAT SPORT BASKET - 1",
       "opponent": "LA CIOTAT SPORT BASKET - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5979,7 +5979,7 @@
       "equipe2": "OLYMPIQUE ROVENAIN",
       "opponent": "OLYMPIQUE ROVENAIN",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -5996,7 +5996,7 @@
       "equipe2": "PAYS SALONAIS BASKET 13 (PSB 13) - 2",
       "opponent": "PAYS SALONAIS BASKET 13 (PSB 13) - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6030,7 +6030,7 @@
       "equipe2": "ABC CARPENTRAS",
       "opponent": "ABC CARPENTRAS",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6064,7 +6064,7 @@
       "equipe2": "VENELLES BASKET CLUB",
       "opponent": "VENELLES BASKET CLUB",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6081,7 +6081,7 @@
       "equipe2": "BASKET CLUB DE L'ETOILE - 1",
       "opponent": "BASKET CLUB DE L'ETOILE - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6098,7 +6098,7 @@
       "equipe2": "SENAS BASKET BALL - 1",
       "opponent": "SENAS BASKET BALL - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
