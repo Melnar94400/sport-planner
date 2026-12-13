@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:18:19.648606+00:00",
+  "generatedAt": "2026-12-13T20:38:39.763908+00:00",
   "club": {
     "id": "12180",
     "code": "SUD0013043",
@@ -6115,7 +6115,7 @@
       "equipe2": "US SIMIANE BOUC BEL AIR - 2",
       "opponent": "US SIMIANE BOUC BEL AIR - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6149,7 +6149,7 @@
       "equipe2": "GOLGOTHS 13",
       "opponent": "GOLGOTHS 13",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6166,7 +6166,7 @@
       "equipe2": "ES PENNES MIRABEAU",
       "opponent": "ES PENNES MIRABEAU",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6183,7 +6183,7 @@
       "equipe2": "US TRAMWAYS DE MARSEILLE - 1",
       "opponent": "US TRAMWAYS DE MARSEILLE - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6200,7 +6200,7 @@
       "equipe2": "OMNISPORT PHOCÉEN POUR L'ÉPANOUISSEMENT ET LA NOUVEAUTÉ DU 3E ARRONDISSEMENT DE MARSEILLE",
       "opponent": "OMNISPORT PHOCÉEN POUR L'ÉPANOUISSEMENT ET LA NOUVEAUTÉ DU 3E ARRONDISSEMENT DE MARSEILLE",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6217,7 +6217,7 @@
       "equipe2": "UNION MARSEILLE BASKET BALL (UMBB)",
       "opponent": "UNION MARSEILLE BASKET BALL (UMBB)",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6234,7 +6234,7 @@
       "equipe2": "AS ROGNAC BASKET - 1",
       "opponent": "AS ROGNAC BASKET - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6285,7 +6285,7 @@
       "equipe2": "ES PENNES MIRABEAU - 1",
       "opponent": "ES PENNES MIRABEAU - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6302,7 +6302,7 @@
       "equipe2": "AIL BLANCARDE - 2",
       "opponent": "AIL BLANCARDE - 2",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6319,7 +6319,7 @@
       "equipe2": "UNION MARSEILLE BASKET BALL (UMBB) - 3",
       "opponent": "UNION MARSEILLE BASKET BALL (UMBB) - 3",
       "salle": "Gymnase des Pennes-Mirabeau",
-      "joue": false,
+      "joue": true,
       "score1": null,
       "score2": null
     },
@@ -6859,7 +6859,7 @@
       "teamLabel": "Championnat FFBB",
       "competition": "Championnat FFBB",
       "isHome": true,
-      "equipe1": "LA CIOTAT SPORT BASKET",
+      "equipe1": "LA CIOTAT SPORT BASKET - 1",
       "equipe2": "CRAU BC - 1",
       "opponent": "CRAU BC - 1",
       "salle": "Gymnase des Pennes-Mirabeau",
